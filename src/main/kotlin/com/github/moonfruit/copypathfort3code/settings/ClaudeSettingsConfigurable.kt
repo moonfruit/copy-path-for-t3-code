@@ -1,4 +1,4 @@
-package com.github.copyclaudereference.settings
+package com.github.moonfruit.copypathfort3code.settings
 
 import com.intellij.openapi.options.Configurable
 import com.intellij.openapi.options.ShowSettingsUtil
@@ -17,7 +17,7 @@ class ClaudeSettingsConfigurable : Configurable {
     private var trailingSpaceCheckbox: JBCheckBox? = null
     private var multiFileSeparatorCombo: JComboBox<String>? = null
 
-    override fun getDisplayName(): String = "Copy Path for Claude Code"
+    override fun getDisplayName(): String = "Copy Path for T3 Code"
 
     override fun createComponent(): JComponent {
         val settings = ClaudeSettings.getInstance()
@@ -54,7 +54,7 @@ class ClaudeSettingsConfigurable : Configurable {
             }
             group("Keyboard Shortcut") {
                 row {
-                    text("Default shortcut: <b>Alt+C</b> (⌥C on macOS)")
+                    text("Default shortcut: <b>Alt+Shift+C</b> (⌥⇧C on macOS)")
                 }
                 row {
                     button("Configure in Keymap...") {
@@ -63,7 +63,7 @@ class ClaudeSettingsConfigurable : Configurable {
                             null as java.awt.Component?,
                             keymapPanel
                         ) {
-                            keymapPanel.selectAction("CopyPathForClaudeCode")
+                            keymapPanel.selectAction("CopyPathForT3Code")
                         }
                     }
                 }

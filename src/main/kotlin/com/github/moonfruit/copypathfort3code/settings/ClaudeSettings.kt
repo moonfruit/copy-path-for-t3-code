@@ -1,4 +1,4 @@
-package com.github.copyclaudereference.settings
+package com.github.moonfruit.copypathfort3code.settings
 
 import com.intellij.openapi.application.ApplicationManager
 import com.intellij.openapi.components.PersistentStateComponent
@@ -6,8 +6,8 @@ import com.intellij.openapi.components.State
 import com.intellij.openapi.components.Storage
 
 @State(
-    name = "CopyPathForClaudeCodeSettings",
-    storages = [Storage("CopyPathForClaudeCode.xml")]
+    name = "CopyPathForT3CodeSettings",
+    storages = [Storage("CopyPathForT3Code.xml")]
 )
 class ClaudeSettings : PersistentStateComponent<ClaudeSettings.State> {
 

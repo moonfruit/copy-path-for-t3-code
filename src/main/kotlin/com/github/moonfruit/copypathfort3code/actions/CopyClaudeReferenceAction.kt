@@ -1,8 +1,8 @@
-package com.github.copyclaudereference.actions
+package com.github.moonfruit.copypathfort3code.actions
 
-import com.github.copyclaudereference.notification.ClaudeNotifier
-import com.github.copyclaudereference.settings.ClaudeSettings
-import com.github.copyclaudereference.util.ClaudeReferenceBuilder
+import com.github.moonfruit.copypathfort3code.notification.ClaudeNotifier
+import com.github.moonfruit.copypathfort3code.settings.ClaudeSettings
+import com.github.moonfruit.copypathfort3code.util.ClaudeReferenceBuilder
 import com.intellij.openapi.actionSystem.ActionUpdateThread
 import com.intellij.openapi.actionSystem.AnAction
 import com.intellij.openapi.actionSystem.AnActionEvent

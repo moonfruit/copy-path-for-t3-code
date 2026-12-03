@@ -1,6 +1,6 @@
-package com.github.copyclaudereference.notification
+package com.github.moonfruit.copypathfort3code.notification
 
-import com.github.copyclaudereference.settings.ClaudeSettings
+import com.github.moonfruit.copypathfort3code.settings.ClaudeSettings
 import com.intellij.notification.NotificationGroupManager
 import com.intellij.notification.NotificationType
 import com.intellij.openapi.application.ApplicationManager
@@ -15,9 +15,9 @@ object ClaudeNotifier {
         if (!settings.showNotification) return
 
         val notification = NotificationGroupManager.getInstance()
-            .getNotificationGroup("Copy Path for Claude Code")
+            .getNotificationGroup("Copy Path for T3 Code")
             .createNotification(
-                "Copied Path for Claude Code",
+                "Copied Path for T3 Code",
                 reference,
                 NotificationType.INFORMATION
             )
